@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <nav class="navbar">
+            <div class="navbar-content">
+                <h1 class="navbar-title">🎓 Campus Virtual</h1>
+                <button id="logoutBtn" class="btn-logout">Cerrar sesión</button>
+            </div>
+        </nav>
+
+        <main class="dashboard-main">
+            <div class="welcome-card">
+                <h2>¡Bienvenido!</h2>
+                <p id="userInfo"></p>
+                <div class="user-details">
+                    <div class="detail">
+                        <strong>Email:</strong>
+                        <span id="userEmail"></span>
+                    </div>
+                    <div class="detail">
+                        <strong>Rol:</strong>
+                        <span id="userRole"></span>
+                    </div>
+                    <div class="detail">
+                        <strong>ID de Usuario:</strong>
+                        <span id="userId"></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-grid">
+                <div class="card">
+                    <h3>📚 Tus Cursos</h3>
+                    <p>Accede a todos tus cursos y materiales didácticos.</p>
+                </div>
+                <div class="card">
+                    <h3>📝 Tus Tareas</h3>
+                    <p>Revisa y entrega tus tareas pendientes.</p>
+                </div>
+                <div class="card">
+                    <h3>📊 Calificaciones</h3>
+                    <p>Consulta tu desempeño académico.</p>
+                </div>
+                <div class="card">
+                    <h3>👨‍🏫 Profesores</h3>
+                    <p>Contacta con tus profesores.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
